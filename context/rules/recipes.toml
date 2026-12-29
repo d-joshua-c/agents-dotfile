@@ -1,0 +1,30 @@
+default_machine = "laptop"
+
+[machines.laptop]
+fragments = ["laptop.md"]
+
+[machines.ci]
+fragments = ["ci.md"]
+
+[groups]
+common = ["coding.md", "@machine"]
+
+[targets.codex]
+output = "generated/codex/AGENTS.md"
+fragments = ["@common"]
+
+[targets.claude-code]
+output = "generated/claude-code/CLAUDE.md"
+fragments = ["@common"]
+
+[targets.pi]
+output = "generated/pi/AGENTS.md"
+fragments = ["@common", "pi.md"]
+
+[targets.opencode]
+output = "generated/opencode/AGENTS.md"
+fragments = ["@common"]
+
+[targets.antigravity]
+output = "generated/antigravity/AGENTS.md"
+fragments = ["@common"]
