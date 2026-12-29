@@ -6,6 +6,9 @@ Change a convention once, keep tool-specific rules separate, and inspect drift w
 This public edition uses fictional machine profiles. It has no model dependencies, credentials,
 network calls, or automatic installation into your home directory.
 
+[Read the design essay · What should a coding agent remember?](https://d-joshua-c.github.io/projects/agents-dotfile/)
+
+
 ## Try it
 
 With [uv](https://docs.astral.sh/uv/) and Python 3.11 or newer, run these commands from the repository root.
